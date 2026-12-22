@@ -6,3 +6,5 @@
 - Anchor the delay to a specific weekday. A named day feels more honest, and funnier, than a vague stretch of time.
 - Keep it to one plain sentence in the 100-200 character range, with no em dash, so it reads cleanly anywhere.
 - Ship it as a tiny Node script that validates the line, creates the output directory, writes entry.txt with exactly one trailing newline, and verifies the written file matches.
+
+Validated locally before submission.
